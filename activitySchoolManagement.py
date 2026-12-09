@@ -29,9 +29,17 @@ class Teacher(Person):
     def role(self):
         print(f'{self.get_name()} is a teacher')
 
+class Principal(Person):
+    def manage_school(self):
+        print(f'{self.get_name()} is managing the school')
+
+    def role(self):
+        print(f'{self.get_name()} is the principal')
+
 # Testing the inherited features
 student = Student("Lina", 20)
 teacher = Teacher("Mona", 30)
+principal = Principal("Mr. X", 55)
 
 print(f"Name: {student.get_name()}")
 print(f"Age: {student.get_age()} (note this age is privately accessed)")
@@ -44,5 +52,12 @@ print(f"Name: {teacher.get_name()}")
 print(f"Age: {teacher.get_age()} (note this age is privately accessed)")
 teacher.teach()
 teacher.role()
+
+print('\n')
+
+print(f'Name: {principal.get_name()}')
+print(f'Age: {teacher.get_age()}')
+principal.manage_school()
+principal.role()
 
 print('\n')
