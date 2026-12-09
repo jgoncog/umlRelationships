@@ -1,3 +1,5 @@
+from abc import ABC, abstractmethod
+
 class Person:
     def __init__(self, name, age):
         self.name = name
@@ -8,6 +10,10 @@ class Person:
 
     def get_age(self):
         return self.__age
+
+    @abstractmethod
+    def role(self):
+        pass
 
 class Student(Person):
     def study(self):
