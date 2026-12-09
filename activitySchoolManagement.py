@@ -52,25 +52,29 @@ guidancecounsel = GuidanceCounselor("Mrs. Jana", 45)
 print(f"Name: {student.get_name()}")
 print(f"Age: {student.get_age()} (note this age is privately accessed)")
 student.study()
-student.role()
 
 print('\n')
 
 print(f"Name: {teacher.get_name()}")
 print(f"Age: {teacher.get_age()} (note this age is privately accessed)")
 teacher.teach()
-teacher.role()
 
 print('\n')
 
 print(f'Name: {principal.get_name()}')
 print(f'Age: {teacher.get_age()}')
 principal.manage_school()
-principal.role()
 
 print('\n')
 
 print(f'Name: {guidancecounsel.get_name()}')
 print(f'Age: {guidancecounsel.get_name()}')
 guidancecounsel.assist_students()
-guidancecounsel.role()
+
+print("\n")
+
+objects = [student, teacher, principal, guidancecounsel] # Makes every object into one class
+
+for i in objects: # Loops through the object class
+    i.role() # Calls the role method from student to guidancecounsel
+    
